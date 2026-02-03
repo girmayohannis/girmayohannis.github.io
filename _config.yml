@@ -1,0 +1,76 @@
+# Site settings
+title: "Girma Yohannis Academic Website"
+email: "girme2005@gmail.com"
+description: "Assistant Professor, Department of computer science, Wolaita Sodo University"
+baseurl: "" # Keep empty for user site
+url: "https://girmayohannis.github.io"  # ← CHANGED
+author: "Dade,GY"
+
+# Build settings
+markdown: kramdown
+permalink: pretty
+timezone: Africa/Addis_Ababa  # ← Changed to Ethiopia timezone
+
+# Theme (using minima which comes with Jekyll)
+theme: minima
+
+# Collections for publications
+collections:
+  publications:
+    output: true
+    permalink: /publications/:path/
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+      type: "publications"
+    values:
+      layout: "publication"
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "page"
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+
+# Academic-specific info
+google_scholar_id: "https://scholar.google.com/citations?user=QVr2-jkAAAAJ&hl=es" # Your Google Scholar ID
+orcid_id: "" # Your ORCID ID
+github_username: "girmayohannis"  # ← CHANGED
+twitter_username: "" # Your Twitter handle
+linkedin_username: "" # Your LinkedIn username
+
+# Education - Update with your real info
+education:
+  - degree: "PhD in Computer Science with NLP specialization"
+    university: "IPN University, Mexico"
+    year: "2023-present"
+  - degree: "MSc in Computer Science"
+    university: "Arba Minch University, Ethiopia"
+    year: "2012-2014"
+  - degree: "BSc in Computer Science"
+    university: "Gondar University, Ethiopia"
+    year: "2008-2011"
+
+# Navigation links
+header_pages:
+  - about.md
+  - research.md
+  - publications.md
+  - teaching.md
+  - contact.md
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
